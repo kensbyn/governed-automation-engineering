@@ -4,6 +4,8 @@ An open, practical methodology for designing, building, governing, and operating
 
 GAE is a working proposal intended to support shared learning and thoughtful engineering. It is not an industry standard, certification, or compliance framework.
 
+**Current published draft: v0.4.** The website hosts the canonical version of the methodology and its supporting resources.
+
 ## Why GAE
 
 Automation is often evaluated by what it executes and how efficiently it runs. Responsible automation engineering also needs to account for why it exists, the impact of failure, the authority it is allowed to exercise, and how it is assured and operated over time.
@@ -66,4 +68,4 @@ The goal is to make automation engineering more deliberate, explainable, and ope
 
 ## License
 
-The GAE methodology and project documentation in this repository are licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/). You may share and adapt the licensed material, including commercially, provided you follow the attribution requirements. See [LICENSE](LICENSE) for the license notice. Third-party material, trademarks, and other content identified as excluded are not covered by this license.
+The written GAE methodology and documentation published at [ken.sbyn.net/frameworks/gae/](https://ken.sbyn.net/frameworks/gae/) and in this repository are licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/). You may share and adapt the licensed material, including commercially, provided you follow the attribution requirements. See [LICENSE](LICENSE) for the license notice. Website code, design, branding, trademarks, and third-party material are excluded unless a separate notice says otherwise.
