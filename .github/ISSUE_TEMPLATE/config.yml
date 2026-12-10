@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions, ideas, and early proposals
+    url: https://github.com/kensbyn/governed-automation-engineering/discussions
+    about: Start a Discussion for questions, new concepts, or proposals that need community feedback.
