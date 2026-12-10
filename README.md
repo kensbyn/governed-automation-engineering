@@ -4,6 +4,8 @@ An open, practical methodology for designing, building, governing, and operating
 
 GAE is a working proposal intended to support shared learning and thoughtful engineering. It is not an industry standard, certification, or compliance framework.
 
+**Current published draft: v0.4.** The website hosts the canonical version of the methodology and its supporting resources.
+
 ## Why GAE
 
 Automation is often evaluated by what it executes and how efficiently it runs. Responsible automation engineering also needs to account for why it exists, the impact of failure, the authority it is allowed to exercise, and how it is assured and operated over time.
@@ -18,14 +20,16 @@ GAE provides a practical way to reason about those concerns across the automatio
 4. **Assurance**: Validate behavior, security, policy compliance, and operational readiness.
 5. **Operations**: Monitor outcomes, manage change, respond to incidents, and retire automation safely.
 
-Risk and autonomy are considered as separate dimensions. The level of control should reflect the potential impact, while autonomy describes what the system is permitted to do.
+Risk and autonomy are separate dimensions. R1–R4 classify the credible consequence of failure, not a combined likelihood-and-impact score. Assess likelihood, exposure, and safeguards separately when determining overall and residual risk. Autonomy describes what the system is permitted to do, and the impact tier constrains which autonomy levels are acceptable.
 
 ### Risk levels
 
-- **R1**: Low impact
-- **R2**: Moderate impact
-- **R3**: High impact
-- **R4**: Critical impact
+R1–R4 classify the credible consequence of failure, from low to critical. They are not a combined likelihood-and-impact score. Assess likelihood, exposure, detectability, and safeguards separately.
+
+- **R1**: Low potential impact
+- **R2**: Moderate potential impact
+- **R3**: High potential impact
+- **R4**: Critical potential impact
 
 ### Autonomy levels
 
@@ -36,7 +40,9 @@ Risk and autonomy are considered as separate dimensions. The level of control sh
 
 These dimensions are not a simple one-to-one mapping. Higher-impact automation requires stronger assurance and tighter boundaries. A3 is not automatically appropriate at any risk level.
 
-## Start here
+## Published documentation and community
+
+The website is the canonical home for the published GAE methodology and resources. This repository is the community space for questions, discussion, issues, and proposed contributions. The repository does not mirror the full website source.
 
 - [GAE overview](https://ken.sbyn.net/frameworks/gae/)
 - [Whitepaper](https://ken.sbyn.net/frameworks/gae/whitepaper.html)
@@ -62,4 +68,4 @@ The goal is to make automation engineering more deliberate, explainable, and ope
 
 ## License
 
-No license has been selected yet. Until one is added, the repository contents remain subject to applicable copyright law. Please do not assume that public availability grants permission to reuse or redistribute the material.
+The written GAE methodology and documentation published at [ken.sbyn.net/frameworks/gae/](https://ken.sbyn.net/frameworks/gae/) and in this repository are licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/). You may share and adapt the licensed material, including commercially, provided you follow the attribution requirements. See [LICENSE](LICENSE) for the license notice. Website code, design, branding, trademarks, and third-party material are excluded unless a separate notice says otherwise.
