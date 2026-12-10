@@ -1,0 +1,44 @@
+name: Methodology proposal
+description: Propose a focused improvement to the GAE concepts or guidance.
+title: "[Proposal]: "
+labels: ["proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For early or exploratory ideas, consider opening a Discussion first. Do not include confidential or sensitive information.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or gap
+      description: What is unclear, missing, inconsistent, or difficult to apply?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context and affected automation
+      description: Describe the general environment or automation type. Keep examples non-confidential.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe the change you recommend.
+    validations:
+      required: true
+  - type: textarea
+    id: tradeoffs
+    attributes:
+      label: Trade-offs and limitations
+      description: What are the downsides, constraints, or unintended consequences?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting examples or references
+      description: Add practical examples, reasoning, or public references.
+    validations:
+      required: false
